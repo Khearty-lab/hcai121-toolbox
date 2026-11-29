@@ -11,10 +11,9 @@ You may use AI tools to help write your code, but you must be able to explain ev
 | | Part | Due | Points |
 |---|------|-----|--------|
 | 1 | **Warm-up:** send your first pull request | Mon 11/30 | 5 |
-| 2 | **Proposal:** say what you will build | Mon 11/30 | 5 |
-| 3 | **Build:** add your game or tool, and send it as a pull request | Fri 12/4 | 25 |
-| 4 | **Evaluation:** explain and evaluate another student's code | Mon 12/7 | 10 |
-| 5 | **Demo:** show your work in class and explain your code | Wed 12/9 | 5 |
+| 2 | **Proposal:** describe what you will build | Mon 11/30 | 5 |
+| 3 | **Build:** add your game or tool, and send it as a pull request | Wed 12/9 | 30 |
+| 4 | **Evaluation:** explain and evaluate another student's code | Tue 12/15 | 10 |
 | | **Total** | | **50** |
 
 ## Getting set up (once)
@@ -104,7 +103,7 @@ Your new page builds on the code from class, without changing it: your file in `
 
 Two limits on any project: the code in `toolbox/` must do real work that your tests check, and it must not save data between visits (no to-do lists or trackers), because files saved on the live site are erased whenever it restarts.
 
-## Part 3: Build it (pull request due Fri 12/4)
+## Part 3: Build it (pull request due Wed 12/9)
 
 1. Start a new branch from `main`:
    ```
@@ -128,17 +127,13 @@ Two limits on any project: the code in `toolbox/` must do real work that your te
    ```
 5. GitHub then runs all the tests in `tests/` on your code: your own tests, the tests for the existing pages, and a check that every page loads without crashing.  A green check means they all passed.  A red X means something failed: click **Details** to see which test failed and why, fix it, and commit and push again.  Your pull request updates automatically.
 
-## Part 4: Evaluation (due Mon 12/7)
+## Part 4: Evaluation (due Tue 12/15)
 
-After the pull requests are merged, you will be assigned one game or tool made by another student.  Read its code and try it on the live site.  Then submit your answers to these three questions on ELMS (about 250 words in all):
+After the pull requests are merged, choose one game or tool made by another student.  It must be a different project from yours.  Read its code and try it on the live site.  Then submit your answers to these three questions on ELMS (about 250 words in all):
 
 1. **How it works.**  In your own words, explain how the game or tool works.  What does the code in `toolbox/` do: what is its main function or class, what goes in, and what comes out?  How does the page use it?  Refer to the actual function and variable names.
 2. **What you would do differently.**  Pick one thing in the code or the design, and say how you would change it and why.
 3. **A feature to add.**  Suggest one new feature and say how you would build it: which function or method you would add or change, and how you would test it.
-
-## Part 5: Demo (Wed 12/9)
-
-Show your game or tool on the live site, and be ready to explain your code and answer questions about it.
 
 ## How the app is organized
 
